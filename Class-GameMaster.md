@@ -1,5 +1,5 @@
 
-### Class GameMaster
+# Class GameMaster
 
 java.lang.Object
 example.GameMaster
@@ -9,14 +9,14 @@ extends java.lang.Object
 
 ## Constructor Summary
 
-# Constructors
+### Constructors
 **Constructor and Description**
 
 GameMaster() 
 
 ## Method Summary
 
-# Methods
+### Methods
 **Modifier and Type Method and Description**
 
 static boolean	enterClick(org.newdawn.slick.GameContainer gc)
