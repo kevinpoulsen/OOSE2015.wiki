@@ -1,22 +1,23 @@
 
-### **Class GameMaster**
+### Class GameMaster
 
 java.lang.Object
 example.GameMaster
 
 public class GameMaster
 extends java.lang.Object
-Constructor Summary
 
-Constructors
-Constructor and Description**
+## Constructor Summary
+
+# Constructors
+**Constructor and Description**
 
 GameMaster() 
 
-Method Summary
+## Method Summary
 
-Methods
-Modifier and Type Method and Description
+# Methods
+**Modifier and Type Method and Description**
 
 static boolean	enterClick(org.newdawn.slick.GameContainer gc)
 boolean method that listens to key click.
@@ -51,11 +52,12 @@ boolean method that listens to key click.
 Methods inherited from class java.lang.Object
 equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait
 
-Constructor Detail 
+## Constructor Detail 
 
 GameMaster
 public GameMaster()
-Method Detail
+
+## Method Detail
 
 timer
 public static void timer()
