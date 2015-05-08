@@ -1,1 +1,1 @@
-![UML Class diagram for OOSE2015 Lunar lander project](http://imgur.com/7c0fQUU)
+![UML Class diagram for OOSE2015 Lunar lander project](http://imgur.com/7c0fQUU.jpeg)
