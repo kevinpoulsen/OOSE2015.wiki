@@ -1,4 +1,4 @@
-### Class Map 
+# Class Map 
 
 java.lang.Object
 example.Map
@@ -8,8 +8,9 @@ extends java.lang.Object
 
 ## Field Summary
 
-# Fields 
-**Modifier and Type	Field and Description**
+### Fields 
+**Modifier and Type**	
+**Field and Description**
 
 static org.newdawn.slick.geom.Shape	mapShape 
 static org.newdawn.slick.geom.Rectangle	rectOne 
@@ -18,15 +19,16 @@ static org.newdawn.slick.geom.Rectangle	rectTwo
 
 ## Constructor Summary
 
-# Constructors 
+### Constructors 
 **Constructor and Description**
 
 Map() 
 
 ## Method Summary
 
-# Methods 
-**Modifier and Type	Method and Description**
+### Methods 
+**Modifier and Type**
+**Method and Description**
 
 static float[]	mapGeneration()
 Method return a array with random generated values, the method random generates the array used for displaying the map.
