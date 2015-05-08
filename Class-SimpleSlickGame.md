@@ -1,4 +1,4 @@
-### Class SimpleSlickGame
+# Class SimpleSlickGame
 
 java.lang.Object
 org.newdawn.slick.BasicGame
@@ -8,33 +8,38 @@ org.newdawn.slick.ControlledInputReciever, org.newdawn.slick.ControllerListener,
 
 public class SimpleSlickGame
 extends org.newdawn.slick.BasicGame
-Field Summary
 
-Fields 
-Modifier and Type	Field and Description
+## Field Summary
+
+# Fields 
+**Modifier and Type**	
+**Field and Description**
 
 boolean	play 
 static int	score 
-org.newdawn.slick.Sound	soundThrust 
-Constructor Summary
+org.newdawn.slick.Sound	soundThrust
+ 
+## Constructor Summary
 
-Constructors 
-Constructor and Description
+#Constructors 
+**Constructor and Description**
 
 SimpleSlickGame(java.lang.String gamename)
 The SimpleSlickGame class includes the methods init(), update(), render() and main().
-Method Summary
 
-Methods 
-Modifier and Type	Method and Description
+## Method Summary
 
-void	init(org.newdawn.slick.GameContainer gc) 
+# Methods 
+**Modifier and Type**	
+**Method and Description**
 
-static void	main(java.lang.String[] args) 
+void init(org.newdawn.slick.GameContainer gc) 
 
-void	render(org.newdawn.slick.GameContainer gc, org.newdawn.slick.Graphics g) 
+static void main(java.lang.String[] args) 
 
-void	update(org.newdawn.slick.GameContainer gc, int i) 
+void render(org.newdawn.slick.GameContainer gc, org.newdawn.slick.Graphics g) 
+
+void update(org.newdawn.slick.GameContainer gc, int i) 
 
 Methods inherited from class org.newdawn.slick.BasicGame
 
@@ -42,18 +47,18 @@ closeRequested, controllerButtonPressed, controllerButtonReleased, controllerDow
 Methods inherited from class java.lang.Object
 
 equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait
-Field Detail
+
+## Field Detail
 
 soundThrust
 
 public org.newdawn.slick.Sound soundThrust
 play
-
 public boolean play
 score
-
 public static int score
-Constructor Detail
+
+##Constructor Detail
 
 SimpleSlickGame
 
@@ -61,10 +66,10 @@ public SimpleSlickGame(java.lang.String gamename)
 The SimpleSlickGame class includes the methods init(), update(), render() and main().
 Parameters:
 gamename -
-Method Detail
+
+## Method Detail
 
 init
-
 public void init(org.newdawn.slick.GameContainer gc)
           throws org.newdawn.slick.SlickException
 Specified by:
@@ -73,8 +78,8 @@ Specified by:
 init in class org.newdawn.slick.BasicGame
 Throws:
 org.newdawn.slick.SlickException
-update
 
+update
 public void update(org.newdawn.slick.GameContainer gc,
           int i)
             throws org.newdawn.slick.SlickException
@@ -84,13 +89,13 @@ Specified by:
 update in class org.newdawn.slick.BasicGame
 Throws:
 org.newdawn.slick.SlickException
-render
 
+render
 public void render(org.newdawn.slick.GameContainer gc,
           org.newdawn.slick.Graphics g)
             throws org.newdawn.slick.SlickException
 Throws:
 org.newdawn.slick.SlickException
-main
 
+main
 public static void main(java.lang.String[] args)
