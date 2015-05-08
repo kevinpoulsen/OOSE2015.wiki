@@ -17,7 +17,8 @@ GameMaster()
 ## Method Summary
 
 ### Methods
-**Modifier and Type Method and Description**
+**Modifier and Type** 
+**Method and Description**
 
 static boolean	enterClick(org.newdawn.slick.GameContainer gc)
 boolean method that listens to key click.
