@@ -1,29 +1,32 @@
-### Class Player
+# Class Player
 
 java.lang.Object
 example.Player
 
 public class Player
 extends java.lang.Object
-Field Summary
 
-Fields 
-Modifier and Type	Field and Description
+## Field Summary
+
+### Fields 
+**Modifier and Type**	
+**Field and Description**
 
 static org.newdawn.slick.Sound	soundThrust 
-
 static org.newdawn.slick.Sound	warning 
 
-Constructor Summary
+## Constructor Summary
 
-Constructors 
-Constructor and Description
+### Constructors 
+**Constructor and Description**
 
 Player() 
-Method Summary
 
-Methods 
-Modifier and Type	Method and Description
+## Method Summary
+
+### Methods 
+**Modifier and Type**	
+**Method and Description**
 
 static boolean	onCollision(org.newdawn.slick.geom.Shape a)
 boolean method to detect onCollision between two shapes.
@@ -53,27 +56,27 @@ public static org.newdawn.slick.Sound soundThrust
 warning
 
 public static org.newdawn.slick.Sound warning
-Constructor Detail
+
+## Constructor Detail
 
 Player
-
 public Player()
-Method Detail
+
+## Method Detail
 
 playerThrust
-
 public static void playerThrust(org.newdawn.slick.GameContainer gc,
                 float angleState)
 Void method for player thrust.
 Parameters:
 gc, - Game functionality library included in the Slick2D engine.
 angleState, - takes in a float variable called angleState which controls the direction the player is going.
-playerPosition
 
+playerPosition
 public static void playerPosition()
 Void method for updating player position based on speed and gravity.
-playerRenderer
 
+playerRenderer
 public static void playerRenderer(org.newdawn.slick.Graphics g,
                   float rotateState,
                   org.newdawn.slick.GameContainer gc)
@@ -82,20 +85,20 @@ Parameters:
 g, - Graphics rendering library included in the Slick2D engine.
 rotateState, - the rotation orientation of the player in angles, used for displaying the player polygon correctly.
 gc, - Game functionality library included in the Slick2D engine.
-onCollision
 
+onCollision
 public static boolean onCollision(org.newdawn.slick.geom.Shape a)
 boolean method to detect onCollision between two shapes.
 Parameters:
 a, - takes a shape as an input.
-playerOffScreen
 
+playerOffScreen
 public static boolean playerOffScreen(org.newdawn.slick.GameContainer gc)
 boolean method for detecting if the player is hits the screen window.
 Parameters:
 gc, - Game functionality library included in the Slick2D engine.
-playerStates
 
+playerStates
 public static float[] playerStates(org.newdawn.slick.GameContainer gc)
 float[] method which fills an array with angle and rotate state.
 Parameters:
