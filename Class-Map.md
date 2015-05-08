@@ -1,5 +1,5 @@
 example
-### **Class Map **
+### Class Map 
 
 java.lang.Object
 example.Map
